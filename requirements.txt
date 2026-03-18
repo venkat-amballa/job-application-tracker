@@ -1,0 +1,6 @@
+playwright
+win11toast
+python-docx
+pypdf
+scikit-learn
+openai

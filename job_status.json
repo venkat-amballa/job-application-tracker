@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-03-18T07:15:17",
+  "sources": {
+    "Dice": {
+      "ok": true,
+      "url": "https://www.dice.com/jobs?filters.postedDate=ONE&filters.employmentType=CONTRACTS&q=java+developer",
+      "fetched_jobs": 17,
+      "total_results": 75,
+      "error": null
+    },
+    "ZipRecruiter (Contract)": {
+      "ok": true,
+      "url": "https://www.ziprecruiter.com/jobs-search?search=java+developer&location=United+States&radius=25&days=1&refine_by_employment=employment_type%3Acontract&refine_by_location_type=&refine_by_salary=&refine_by_salary_ceil=&refine_by_apply_type=&refine_by_experience_level=&lk=vQ02JyBuZnugQyXaM6xeMA",
+      "fetched_jobs": 14,
+      "total_results": 14,
+      "error": null
+    }
+  },
+  "new_jobs_count": 0,
+  "total_seen_jobs": 122
+}

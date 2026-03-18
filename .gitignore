@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+
+.monster-playwright-profile/
+.dice-playwright-profile/
+.toast-launchers/
+
+automated_job_application_dice/.dice-playwright-profile/
+
+*.log
+
+chatgpt_key.txt
+automated_job_application_dice/chatgpt_key.txt
